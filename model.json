@@ -1,0 +1,103 @@
+{
+  "features": [
+    "income",
+    "age",
+    "loan"
+  ],
+  "accuracy_test": 0.97,
+  "f1_test": 0.8929,
+  "tree": {
+    "feature_idx": 1,
+    "feature": "age",
+    "threshold": 34.920616149902344,
+    "left": {
+      "feature_idx": 2,
+      "feature": "loan",
+      "threshold": 5903.45703125,
+      "left": {
+        "feature_idx": 2,
+        "feature": "loan",
+        "threshold": 3674.8519287109375,
+        "left": {
+          "feature_idx": 0,
+          "feature": "income",
+          "threshold": 21333.2880859375,
+          "left": {
+            "leaf": true,
+            "prob_default": 0.4375,
+            "pred": 0,
+            "samples": 1
+          },
+          "right": {
+            "leaf": true,
+            "prob_default": 0.022988505747126436,
+            "pred": 0,
+            "samples": 1
+          }
+        },
+        "right": {
+          "feature_idx": 0,
+          "feature": "income",
+          "threshold": 41749.05078125,
+          "left": {
+            "leaf": true,
+            "prob_default": 0.8363636363636363,
+            "pred": 1,
+            "samples": 1
+          },
+          "right": {
+            "leaf": true,
+            "prob_default": 0.08333333333333333,
+            "pred": 0,
+            "samples": 1
+          }
+        }
+      },
+      "right": {
+        "feature_idx": 0,
+        "feature": "income",
+        "threshold": 58819.6328125,
+        "left": {
+          "feature_idx": 2,
+          "feature": "loan",
+          "threshold": 6341.20947265625,
+          "left": {
+            "leaf": true,
+            "prob_default": 0.8095238095238095,
+            "pred": 1,
+            "samples": 1
+          },
+          "right": {
+            "leaf": true,
+            "prob_default": 1.0,
+            "pred": 1,
+            "samples": 1
+          }
+        },
+        "right": {
+          "feature_idx": 2,
+          "feature": "loan",
+          "threshold": 7793.489501953125,
+          "left": {
+            "leaf": true,
+            "prob_default": 0.0,
+            "pred": 0,
+            "samples": 1
+          },
+          "right": {
+            "leaf": true,
+            "prob_default": 0.9622641509433962,
+            "pred": 1,
+            "samples": 1
+          }
+        }
+      }
+    },
+    "right": {
+      "leaf": true,
+      "prob_default": 0.0,
+      "pred": 0,
+      "samples": 1
+    }
+  }
+}
